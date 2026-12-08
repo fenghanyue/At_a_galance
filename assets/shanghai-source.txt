@@ -1,0 +1,4 @@
+Contains Shanghai district boundaries from geoBoundaries CHN ADM3, © OpenStreetMap contributors, via Lee Beryman and geoBoundaries. Boundary year 2017. Filtered to the 16 administrative districts of Shanghai and relabeled with official district codes. Distributed under ODbL 1.0. The complete derived database is the adjacent shanghai-districts.json, in open JSON format.
+License: https://opendatacommons.org/licenses/odbl/1-0/
+Attribution: https://www.openstreetmap.org/copyright
+Upstream metadata: https://www.geoboundaries.org/api/current/gbOpen/CHN/ADM3/

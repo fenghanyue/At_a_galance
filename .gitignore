@@ -1,0 +1,10 @@
+/out/
+/assets/china-weather-regions.bin
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+local.properties
